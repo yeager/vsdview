@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: vsdview/app.py:245
-msgid "Translate this app: https://www.transifex.com/danielnylander/vsdview/"
+msgid "Translate this app: https://www.danielnylander.se/translations"
 msgstr ""
 
 #: vsdview/app.py:246
