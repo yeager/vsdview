@@ -25,7 +25,7 @@
   </description>
   <url type="homepage">https://github.com/yeager/vsdview</url>
   <url type="bugtracker">https://github.com/yeager/vsdview/issues</url>
-  <url type="translate">https://www.transifex.com/danielnylander/vsdview/</url>
+  <url type="translate">https://www.danielnylander.se/translations</url>
   <developer id="org.nylander">
     <name>Daniel Nylander</name>
   </developer>
